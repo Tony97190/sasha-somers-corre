@@ -110,3 +110,48 @@ footer a { margin-top: 24px }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
 }
+
+/* Galerie et fiches des projets */
+.gallery, .views {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 44px);
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: white;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+}
+.project-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.project-card > div {
+  padding: clamp(20px, 2.3vw, 36px);
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.project-card h2 { font-size: clamp(1.5rem, 2.3vw, 2.35rem) }
+.project-card p { margin-bottom: 24px }
+.project-card span, .back {
+  align-self: flex-start;
+  margin-top: auto;
+  font-weight: 650;
+  border-bottom: 3px solid var(--amber);
+}
+.project-card:hover, .project-card:focus-visible { border-color: var(--amber) }
+.views { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 36px }
+.views.single { grid-template-columns: minmax(0, 760px); justify-content: center }
+.views img { display: block; width: 100%; border-radius: 14px; cursor: zoom-in }
+.arm-description p { max-width: 75ch }
+@media (max-width: 740px) {
+  .gallery { grid-template-columns: 1fr }
+  .views { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .views a:first-child { grid-column: 1 / -1 }
+}

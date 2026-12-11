@@ -155,3 +155,7 @@ footer a { margin-top: 24px }
   .views { grid-template-columns: repeat(2, minmax(0, 1fr)) }
   .views a:first-child { grid-column: 1 / -1 }
 }
+
+.pcb { margin-top: 42px }
+.pcb img { display: block; width: 100%; height: auto; margin-bottom: 12px; border-radius: 14px; cursor: zoom-in }
+.pcb a:hover strong { text-decoration: underline var(--amber) 2px; text-underline-offset: 4px }

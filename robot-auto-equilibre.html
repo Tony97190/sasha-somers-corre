@@ -27,7 +27,7 @@
     <div class="wrap block">
       <a class="back" href="projets.html">Tous les projets</a>
       <h1 id="projets">Robot auto-équilibré</h1>
-      <a class="study-link" href="#concevoir">Voir la compétence Concevoir</a>
+      <a class="study-link" href="#bilan">Voir mon bilan</a>
       <div class="views single">
         <a href="robot-v1.jpg" target="_blank" rel="noopener"><img src="robot-v1.jpg" alt="Agrandir la vue du prototype V1.1 du robot"></a>
       </div>
@@ -57,66 +57,12 @@
           </a>
         </div>
       </article>
-      <section class="design-study" aria-labelledby="concevoir">
+      <section class="design-study" aria-labelledby="bilan">
         <p class="eyebrow">BUT2 · Parcours ESE</p>
-        <h2 id="concevoir">Concevoir la partie GEII d’un système</h2>
-        <p class="intro">Pour que le robot garde son équilibre, il doit détecter son inclinaison et corriger le mouvement des roues. Mon travail a consisté à traduire ces fonctions en un schéma électrique. L’enjeu suivant est de vérifier que les choix retenus sont fiables.</p>
-
-        <article id="ac21-01">
-          <div>
-            <small>AC21.01</small>
-            <h3>Proposer des solutions techniques liées à l’analyse fonctionnelle</h3>
-          </div>
-          <div>
-            <p>Avec mon binôme, nous avons choisi de regrouper les capteurs, la commande des moteurs et la communication sur une seule carte. J’ai réalisé l’intégralité du schéma sous KiCad. Le fonctionnement attendu du robot permet de suivre le trajet de l’information, de la mesure jusqu’au mouvement des roues.</p>
-            <dl>
-              <dt>Détecter l’inclinaison</dt>
-              <dd>Les mesures des capteurs doivent permettre au microcontrôleur STM32 d’estimer l’écart entre la position du robot et la verticale.</dd>
-              <dt>Calculer la correction</dt>
-              <dd>La régulation PID utilise cet écart, son évolution et son accumulation dans le temps pour calculer la commande à appliquer aux moteurs.</dd>
-              <dt>Agir sur les roues</dt>
-              <dd>La commande des moteurs à courant continu doit déplacer les roues de façon à ramener le robot vers l’équilibre.</dd>
-            </dl>
-            <p><strong>Ce que montrent les vues 3D.</strong> Sur la <a href="RAE_PCB1.png" target="_blank" rel="noopener">face composants</a>, on distingue les modules et les borniers. La <a href="RAE_PCB2.png" target="_blank" rel="noopener">face arrière</a> montre la place occupée par le support de batteries. Pour suivre les liaisons électriques entre les blocs, il reste à joindre un extrait annoté de mon schéma KiCad.</p>
-          </div>
-        </article>
-
-        <article id="ac21-02">
-          <div>
-            <small>AC21.02</small>
-            <h3>Dérisquer les solutions techniques retenues</h3>
-          </div>
-          <div>
-            <p>Sur une carte unique, la mesure de l’inclinaison et la commande des moteurs coexistent. Si le démarrage des moteurs perturbe la mesure, le programme risque de corriger une inclinaison qui n’existe pas. Voici comment je pourrais examiner ce risque sur le prototype.</p>
-            <ol>
-              <li><strong>Établir une référence.</strong> Maintenir le châssis à un angle fixe, roues dégagées, puis enregistrer l’inclinaison estimée avec les moteurs à l’arrêt.</li>
-              <li><strong>Comparer les mesures.</strong> Sans changer l’angle du châssis, répéter le relevé au démarrage puis en fonctionnement des moteurs, avec la même durée et la même fréquence d’échantillonnage.</li>
-              <li><strong>Interpréter les écarts.</strong> Comparer la moyenne et les fluctuations du signal à la tolérance définie avant l’essai. Si un écart apparaît, examiner séparément les vibrations et les variations de tension pour en rechercher la cause.</li>
-            </ol>
-            <p><strong>Preuve à produire.</strong> Un graphique superposant les relevés, avec l’angle de référence, les conditions de mesure et la tolérance retenue, permettrait de justifier la décision de conserver ou de modifier la solution.</p>
-          </div>
-        </article>
-
         <div class="reflection">
-          <h3>Mon bilan au stade du prototype</h3>
+          <h2 id="bilan">Mon bilan au stade du prototype</h2>
           <p>Je sais représenter les fonctions du robot dans un schéma électrique complet. Le point que je dois encore approfondir est la justification de l’architecture. Une carte unique peut réduire le câblage entre les modules, mais elle impose de tenir compte des interactions entre la puissance et les capteurs. Si je reprenais la conception, je fixerais dès le départ la variation de mesure acceptable pour pouvoir juger la solution à partir des essais.</p>
         </div>
-
-        <details>
-          <summary>Preuves et autoévaluation par apprentissage</summary>
-          <div class="scroll" tabindex="0" role="region" aria-label="Tableau des preuves du robot auto-équilibré">
-            <table>
-              <thead>
-                <tr><th scope="col">Apprentissage critique</th><th scope="col">Projet associé</th><th scope="col">Travail personnel</th><th scope="col">Preuve</th><th scope="col">Niveau de maîtrise</th><th scope="col">Axe d’amélioration</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">AC21.01</th><td>Robot auto-équilibré</td><td>Schéma électrique complet sous KiCad</td><td>Vues 3D de la carte disponibles. Schéma annoté à joindre.</td><td>Conception réalisée, choix à étayer.</td><td>Comparer le câblage et les contraintes d’une carte unique avec une solution à plusieurs cartes.</td></tr>
-                <tr><th scope="row">AC21.02</th><td>Robot auto-équilibré</td><td>Vérifications à documenter sur mon schéma et sur la carte</td><td>Relevés comparatifs à documenter.</td><td>À évaluer après les essais.</td><td>Fixer une tolérance et justifier la décision à partir des résultats.</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </details>
-        <a class="source" href="https://www.univ-orleans.fr/upload/public/2026-03/Programme%20BUT%20GEII.pdf#page=18">Programme national du BUT GEII, parcours ESE, p. 18</a>
       </section>
     </div>
   </section>

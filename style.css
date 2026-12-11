@@ -46,8 +46,8 @@ button { display: none }
 .eyebrow { display: flex; align-items: center; gap: 1.6vw; text-transform: uppercase; font-size: clamp(.8rem,1.2vw,1.3rem); letter-spacing: .25em; font-weight: 650; color: var(--ink) }
 .eyebrow::before { content: ""; width: 3.1vw; height: 4px; background: var(--amber) }
 h1, h2, h3 { font-family: Arial, sans-serif; letter-spacing: -.055em; line-height: 1.08 }
-h1 { font-size: min(7.55vw,126px); line-height: .9; letter-spacing: -.07em; margin: .43em 0 .22em; font-weight: 900; -webkit-text-stroke: .027em; white-space: nowrap }
-h1 span { color: var(--amber) }
+h1 { font-size: min(7.45vw,124px); line-height: .92; letter-spacing: -.055em; margin: .43em 0 .22em; font-weight: 700; -webkit-text-stroke: .014em; white-space: nowrap }
+h1 span { display: inline-block; width: .21em; height: .21em; margin-left: .07em; border-radius: 50%; background: var(--amber); color: transparent; overflow: hidden; vertical-align: baseline; line-height: 0 }
 p { color: #404040; font-size: 1.08rem; max-width: 62ch }
 p + p { margin-top: 1em }
 .lead { font-size: min(2.82vw,47px); letter-spacing: -.052em; line-height: 1.2; font-weight: 500 }
@@ -96,7 +96,7 @@ footer a { margin-top: 24px }
   nav.open { display: grid; gap: 6px; justify-items: start }
   .hero { aspect-ratio: auto; padding-bottom: 78vw }
   .hero > div:first-child { width: 100%; padding: 10vw 5% 0 }
-  h1 { font-size: 13vw }
+  h1 { font-size: 12.6vw }
   .lead { font-size: 5.2vw }
   .actions { font-size: clamp(1rem,3.4vw,1.35rem); gap: 6vw; margin-top: 6vw }
   .primary { padding: .65em 1.2em }

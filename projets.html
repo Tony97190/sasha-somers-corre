@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes projets · Sasha Somers-Corre</title>
+  <meta name="description" content="Portfolio de Sasha Somers-Corre, en BUT GEII à Montpellier. Robotique, conception électronique et programmation embarquée.">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script defer src="navigation.js?v=3"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./">SSC</a>
+    <button aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="./">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="projets.html" aria-current="page">Mes projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="work" aria-labelledby="projets">
+    <div class="wrap block">
+      <p class="eyebrow">Mes compétences et réalisations</p>
+      <h1 id="projets">Mes projets</h1>
+      <article class="feature">
+        <div>
+          <small>Projet tutoré en binôme · Depuis octobre 2026</small>
+          <h2>Robot auto-équilibré</h2>
+          <p>Notre objectif est de maintenir le robot en équilibre en ajustant la commande de ses moteurs à courant continu. Nous travaillons sur une régulation PID programmée sur STM32 avec STM32CubeIDE.</p>
+          <p>J’ai conçu l’intégralité du schéma électrique sous KiCad. Avec mon binôme, j’ai aussi travaillé sur la modélisation mécanique dans Fusion 360 et sur la programmation. Le robot est au stade du prototype.</p>
+        </div>
+        <figure>
+          <figcaption>Architecture de la carte unique</figcaption>
+          <div class="board"><b>Capteurs</b><b>Commande des moteurs</b><b>Communication</b></div>
+          <small>Vue fonctionnelle simplifiée</small>
+        </figure>
+      </article>
+      <details>
+        <summary>Compétence BUT2 · Concevoir la partie GEII d’un système</summary>
+        <p>Je sais traduire les trois fonctions de la carte en un schéma électrique complet. Pour évaluer la fiabilité de cette architecture, il me reste à confronter mes choix aux mesures sur le prototype.</p>
+        <div class="matrix">
+          <div><h3>AC21.01 · Proposer des solutions techniques liées à l’analyse fonctionnelle</h3><p>Nous avons choisi une carte unique. Pour expliquer ce choix, je dois encore annoter mon schéma KiCad et relier chaque bloc au besoin correspondant.</p></div>
+          <div><h3>AC21.02 · Dérisquer les solutions techniques retenues</h3><p>Un essai à mener consiste à comparer les relevés des capteurs lorsque les moteurs sont à l’arrêt puis en marche. Les mesures permettront d’évaluer les perturbations éventuelles.</p></div>
+        </div>
+        <details><summary>Tableau des preuves et de l’autoévaluation</summary><div class="scroll" tabindex="0">
+          <table><thead><tr><th>Apprentissage critique</th><th>Projet associé</th><th>Travail personnel</th><th>Preuve</th><th>Niveau de maîtrise</th><th>Axes d’amélioration</th></tr></thead>
+          <tbody><tr><th>AC21.01</th><td>Robot auto-équilibré</td><td>Schéma complet</td><td>Extrait KiCad à joindre</td><td>Conception réalisée, justification à étayer</td><td>Comparer les architectures possibles</td></tr>
+          <tr><th>AC21.02</th><td>Robot auto-équilibré</td><td>Vérifications à documenter</td><td>Protocole et relevés à produire</td><td>À évaluer après essais</td><td>Définir des seuils avant les mesures</td></tr></tbody></table>
+        </div></details>
+        <a class="source" href="https://www.univ-orleans.fr/upload/public/2026-03/Programme%20BUT%20GEII.pdf#page=18">Programme national du BUT GEII, parcours ESE, p. 18</a>
+      </details>
+      <div class="matrix more">
+        <article><small>Projet personnel · Depuis avril 2026</small><h2>Bras articulé à quatre axes</h2><p>Je modélise les articulations sous Fusion 360, j’imprime les pièces en 3D et je programme la commande sur Arduino UNO R4. À terme, j’aimerais passer à six ou sept axes et calculer les angles nécessaires pour atteindre une position donnée.</p></article>
+        <article><small>Compétition en équipe · Décembre 2025</small><h2>Challenge Stäubli</h2><p>J’ai programmé les déplacements d’un robot industriel en VAL3, en travaillant sur les repères, les trajectoires et l’ordre des tâches. Notre équipe a terminé à la troisième place régionale.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap block split">
+    <h2>Contact</h2>
+    <div><p class="intro">Je recherche un stage de 8 à 10 semaines à partir du 3 mai 2027 à Montpellier ou dans sa région.</p>
+    <a class="secondary" href="https://www.linkedin.com/in/sasha-somers-corre/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a></div>
+  </div>
+</footer>
+</body>
+</html>

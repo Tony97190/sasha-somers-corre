@@ -46,7 +46,7 @@ button { display: none }
 .eyebrow { display: flex; align-items: center; gap: 1.6vw; text-transform: uppercase; font-size: clamp(.8rem,1.2vw,1.3rem); letter-spacing: .25em; font-weight: 650; color: var(--ink) }
 .eyebrow::before { content: ""; width: 3.1vw; height: 4px; background: var(--amber) }
 h1, h2, h3 { font-family: Arial, sans-serif; letter-spacing: -.055em; line-height: 1.08 }
-h1 { font-size: min(7.45vw,124px); line-height: .92; letter-spacing: -.055em; margin: .43em 0 .22em; font-weight: 700; -webkit-text-stroke: .014em; white-space: nowrap }
+.hero h1 { font-size: min(7.45vw,124px); line-height: .92; letter-spacing: -.055em; margin: .43em 0 .22em; font-weight: 700; -webkit-text-stroke: .014em; white-space: nowrap }
 h1 span { display: inline-block; width: .21em; height: .21em; margin-left: .07em; border-radius: 50%; background: var(--amber); color: transparent; overflow: hidden; vertical-align: baseline; line-height: 0 }
 p { color: #404040; font-size: 1.08rem; max-width: 62ch }
 p + p { margin-top: 1em }
@@ -61,17 +61,17 @@ footer .secondary { background: white; color: var(--ink); border: 0 }
 small { font-weight: 600; color: #784200; font-size: .93rem }
 .block { padding-block: clamp(55px,7vw,100px) }
 .split { grid-template-columns: 32% 62% }
-h2 { font-size: clamp(2.1rem,4vw,3.6rem) }
+main > div.split h1, .work h1, footer h2 { font-size: clamp(2.1rem,4vw,3.6rem) }
 .intro { font-size: clamp(1.25rem,1.85vw,1.6rem); line-height: 1.45; color: inherit; letter-spacing: -.025em; font-weight: 500 }
-.path { border-top: 1px solid var(--line) }
+
 .path article { position: relative; border-left: 1px solid #ddd; padding: 0 0 34px 32px }
 .path article:last-child { padding-bottom: 0; border-left-color: transparent }
 .path article::before { content: ""; position: absolute; top: 8px; left: -6px; width: 11px; height: 11px; background: var(--amber); border-radius: 50%; box-shadow: 0 0 0 5px #fff2dd }
-h3 { font-size: 1.55rem; margin: 10px 0 15px }
+article h2 { font-size: 1.55rem; margin: 10px 0 15px }
 .work { background: #f7f7f6 }
-.work h2 { margin: 14px 0 40px }
+.work h1 { margin: 14px 0 40px }
 .feature { grid-template-columns: 53% 41%; align-items: center }
-.feature h3 { font-size: clamp(2rem,3vw,2.7rem) }
+.feature h2 { font-size: clamp(2rem,3vw,2.7rem) }
 figure { background: radial-gradient(#ffffff24 1px, transparent 1px) 0 0/17px 17px,#171717; padding: 34px; color: white; border-radius: 20px; text-align: center }
 figcaption { font-size: 1.25rem; font-weight: 600 }
 .board { margin: 22px auto; border: 1px solid #ff9400; border-radius: 12px; padding: 16px; display: grid; gap: 10px }
@@ -80,7 +80,7 @@ figure small { color: #efefef; font-weight: 400 }
 details { margin-top: 32px; background: white; border: 1px solid var(--line); border-radius: 12px; padding: 0 24px }
 summary { cursor: pointer; padding: 20px 0; color: var(--amber); font-weight: 650 }
 .matrix { grid-template-columns: 1fr 1fr; margin-top: 28px }
-h4 { margin-bottom: 12px }
+.matrix h3 { margin-bottom: 12px }
 .more { margin-top: 52px }
 .more article { padding-top: 24px; border-top: 2px solid #ffa022 }
 .source { display: inline-block; margin: 20px 0; text-decoration: underline }
@@ -96,7 +96,7 @@ footer a { margin-top: 24px }
   nav.open { display: grid; gap: 6px; justify-items: start }
   .hero { aspect-ratio: auto; padding-bottom: 78vw }
   .hero > div:first-child { width: 100%; padding: 10vw 5% 0 }
-  h1 { font-size: 12.6vw }
+  .hero h1 { font-size: 12.6vw }
   .lead { font-size: 5.2vw }
   .actions { font-size: clamp(1rem,3.4vw,1.35rem); gap: 6vw; margin-top: 6vw }
   .primary { padding: .65em 1.2em }

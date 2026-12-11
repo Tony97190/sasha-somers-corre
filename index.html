@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasha Somers-Corre · Robotique et systèmes embarqués</title>
+  <meta name="description" content="Portfolio de Sasha Somers-Corre, en BUT GEII à Montpellier. Robotique, conception électronique et programmation embarquée.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="navigation.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#accueil">SSC</a>
+    <button aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <a href="#accueil" aria-current="location">Accueil</a>
+      <a href="#profil">À propos</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#projets">Mes projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section aria-labelledby="profil">
+    <div id="accueil">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">BUT GEII &nbsp;/&nbsp; Montpellier</p>
+          <h1>Sasha<br>Somers-Corre<span>.</span></h1>
+          <p class="lead">Robotique et systèmes embarqués</p>
+          <div class="actions">
+            <a class="primary" href="#projets">Découvrir mes projets</a>
+            <a class="secondary" target="_blank" rel="noopener" href="https://www.linkedin.com/in/sasha-somers-corre/overlay/1796237782660/single-media-viewer/?profileId=ACoAAGQ8TfQBY7m0s1d6Nd0-GClC679DR6qPnV8">Mon CV</a>
+          </div>
+        </div>
+        <div class="arm" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="wrap split block">
+      <h2 id="profil">Qui suis-je ?</h2>
+      <div>
+        <p class="intro">J’ai toujours aimé fabriquer des objets. Avec la robotique, je peux dessiner une pièce, l’imprimer en 3D et écrire le programme qui la met en mouvement.</p>
+        <p>J’ai choisi le BUT Génie électrique et informatique industrielle pour devenir ingénieure en robotique. Les robots humanoïdes, les drones et les systèmes autonomes m’intéressent particulièrement.</p>
+        <p>Sur mon temps libre, j’expérimente avec des cartes Arduino, ESP32 et STM32. Je pratique aussi la musculation, la boxe anglaise, l’escalade et le kayak.</p>
+      </div>
+    </div>
+    <div class="wrap split block path">
+      <h2 id="parcours">Mon parcours</h2>
+      <div>
+        <article><small>Depuis 2025 · Montpellier</small><h3>BUT GEII, parcours ESE</h3><p>Je suis en formation initiale à l’IUT de Montpellier-Sète. En électronique et systèmes embarqués, je travaille sur la programmation en C, la conception de cartes et les mesures à l’oscilloscope.</p></article>
+        <article><small>2024–2025 · Guadeloupe</small><h3>Parcours mathématiques au CNED</h3><p>Entre mon bac et mon entrée en BUT, j’ai suivi un parcours de mathématiques à distance.</p></article>
+        <article><small>2024 · Les Abymes, Guadeloupe</small><h3>Baccalauréat général, mention assez bien</h3><p>Au lycée Jardin d’Essai, j’ai étudié les mathématiques, la NSI et les SVT en première. J’ai poursuivi la NSI et les SVT en terminale.</p></article>
+        <article><small>Étés 2023 à 2026 · Le Gosier, Guadeloupe</small><h3>Expérience en logistique</h3><p>Pendant les vacances scolaires, j’ai participé à la gestion des commandes et des stocks, à la facturation et au suivi des clients chez Fungi FWI.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="work" aria-labelledby="projets">
+    <div class="wrap block">
+      <p class="eyebrow">Mes compétences et réalisations</p>
+      <h2 id="projets">Mes projets</h2>
+      <article class="feature">
+        <div>
+          <small>Projet tutoré en binôme · Depuis octobre 2026</small>
+          <h3>Robot auto-équilibré</h3>
+          <p>Notre objectif est de maintenir le robot en équilibre en ajustant la commande de ses moteurs à courant continu. Nous travaillons sur une régulation PID programmée sur STM32 avec STM32CubeIDE.</p>
+          <p>J’ai conçu l’intégralité du schéma électrique sous KiCad. Avec mon binôme, j’ai aussi travaillé sur la modélisation mécanique dans Fusion 360 et sur la programmation. Le robot est au stade du prototype.</p>
+        </div>
+        <figure>
+          <figcaption>Architecture de la carte unique</figcaption>
+          <div class="board"><b>Capteurs</b><b>Commande des moteurs</b><b>Communication</b></div>
+          <small>Vue fonctionnelle simplifiée</small>
+        </figure>
+      </article>
+      <details>
+        <summary>Compétence BUT2 · Concevoir la partie GEII d’un système</summary>
+        <p>Je sais traduire les trois fonctions de la carte en un schéma électrique complet. Pour évaluer la fiabilité de cette architecture, il me reste à confronter mes choix aux mesures sur le prototype.</p>
+        <div class="matrix">
+          <div><h4>AC21.01 · Proposer des solutions techniques liées à l’analyse fonctionnelle</h4><p>Nous avons choisi une carte unique. Pour expliquer ce choix, je dois encore annoter mon schéma KiCad et relier chaque bloc au besoin correspondant.</p></div>
+          <div><h4>AC21.02 · Dérisquer les solutions techniques retenues</h4><p>Un essai à mener consiste à comparer les relevés des capteurs lorsque les moteurs sont à l’arrêt puis en marche. Les mesures permettront d’évaluer les perturbations éventuelles.</p></div>
+        </div>
+        <details><summary>Tableau des preuves et de l’autoévaluation</summary><div class="scroll" tabindex="0">
+          <table><thead><tr><th>Apprentissage critique</th><th>Projet associé</th><th>Travail personnel</th><th>Preuve</th><th>Niveau de maîtrise</th><th>Axes d’amélioration</th></tr></thead>
+          <tbody><tr><th>AC21.01</th><td>Robot auto-équilibré</td><td>Schéma complet</td><td>Extrait KiCad à joindre</td><td>Conception réalisée, justification à étayer</td><td>Comparer les architectures possibles</td></tr>
+          <tr><th>AC21.02</th><td>Robot auto-équilibré</td><td>Vérifications à documenter</td><td>Protocole et relevés à produire</td><td>À évaluer après essais</td><td>Définir des seuils avant les mesures</td></tr></tbody></table>
+        </div></details>
+        <a class="source" href="https://www.univ-orleans.fr/upload/public/2026-03/Programme%20BUT%20GEII.pdf#page=18">Programme national du BUT GEII, parcours ESE, p. 18</a>
+      </details>
+      <div class="matrix more">
+        <article><small>Projet personnel · Depuis avril 2026</small><h3>Bras articulé à quatre axes</h3><p>Je modélise les articulations sous Fusion 360, j’imprime les pièces en 3D et je programme la commande sur Arduino UNO R4. À terme, j’aimerais passer à six ou sept axes et calculer les angles nécessaires pour atteindre une position donnée.</p></article>
+        <article><small>Compétition en équipe · Décembre 2025</small><h3>Challenge Stäubli</h3><p>J’ai programmé les déplacements d’un robot industriel en VAL3, en travaillant sur les repères, les trajectoires et l’ordre des tâches. Notre équipe a terminé à la troisième place régionale.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap block split">
+    <h2>Contact</h2>
+    <div><p class="intro">Je recherche un stage de 8 à 10 semaines à partir du 3 mai 2027 à Montpellier ou dans sa région.</p>
+    <a class="secondary" href="https://www.linkedin.com/in/sasha-somers-corre/" target="_blank" rel="noopener">Me contacter sur LinkedIn</a></div>
+  </div>
+</footer>
+</body>
+</html>
